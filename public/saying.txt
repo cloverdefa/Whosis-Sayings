@@ -171,3 +171,6 @@ samwumobile,老公：那個女人不生孩,就你矯情。
 
 samwumobile,人生先苦不一定後甘，
 但是先甘一定是真甘。;
+
+samwumobile,愛情就像巧克力，<br>
+<del>單身狗吃了會死</del>。
